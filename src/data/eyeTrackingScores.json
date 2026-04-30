@@ -1,0 +1,189 @@
+{
+  "sessionId": "CASE-2025-12-09-001",
+  "surgeon": {
+    "id": "SURG-143",
+    "name": "Mr. William Jackson",
+    "experienceLevel": "expert"
+  },
+  "metadata": {
+    "procedureType": "TKA Subvastus Approach",
+    "durationSeconds": 3504,
+    "recordingStartedAt": "2025-12-09T09:00:00Z"
+  },
+  "panels": {
+    "attentionHub": {
+      "fixationDuration": {
+        "meanMs": 220,
+        "medianMs": 210,
+        "stdevMs": 40,
+        "expertRangeMs": {
+          "min": 180,
+          "max": 260
+        },
+        "timelineSegments": [
+          { "segment": "access", "meanMs": 230 },
+          { "segment": "exposure", "meanMs": 215 },
+          { "segment": "critical_view", "meanMs": 210 },
+          { "segment": "dissection", "meanMs": 225 },
+          { "segment": "clip_and_cut", "meanMs": 220 },
+          { "segment": "closure", "meanMs": 215 }
+        ]
+      },
+      "focusedAttentionIndex": {
+        "value": 0.91,
+        "scale": "0-1",
+        "interpretation": "high_focus",
+        "thresholds": {
+          "low": 0.6,
+          "medium": 0.75,
+          "high": 0.85
+        }
+      },
+      "dwellTimePerRoi": {
+        "totalDwellMs": 3600000,
+        "rois": [
+          {
+            "roiId": "primary_field",
+            "label": "Surgical field",
+            "dwellMs": 2592000,
+            "percentOfTotal": 72.0
+          },
+          {
+            "roiId": "monitor_main",
+            "label": "Primary monitor",
+            "dwellMs": 648000,
+            "percentOfTotal": 18.0
+          },
+          {
+            "roiId": "instrument_tray",
+            "label": "Instrument tray",
+            "dwellMs": 252000,
+            "percentOfTotal": 7.0
+          },
+          {
+            "roiId": "assistant",
+            "label": "Assistant / team",
+            "dwellMs": 108000,
+            "percentOfTotal": 3.0
+          }
+        ]
+      }
+    },
+
+    "workflowEfficiencyPanel": {
+      "scanpathComplexity": {
+        "normalized": 0.18,
+        "scale": "0-1 (lower is better)",
+        "expertRange": {
+          "min": 0.15,
+          "max": 0.35
+        },
+        "totalPathLengthDeg": 14580,
+        "saccadesCount": 8100
+      },
+      "transitionMatrix": {
+        "rois": [
+          "primary_field",
+          "monitor_main",
+          "instrument_tray",
+          "assistant"
+        ],
+        "matrix": [
+          [0.00, 0.58, 0.22, 0.20],
+          [0.61, 0.00, 0.24, 0.15],
+          [0.54, 0.29, 0.00, 0.17],
+          [0.63, 0.22, 0.15, 0.00]
+        ],
+        "notes": "Rows are source ROI, columns are target ROI. High probability of returning to primary_field indicates efficient loop."
+      }
+    },
+
+    "cognitiveLoadBar": {
+      "pupilDilation": {
+        "baselineMm": 3.1,
+        "meanTaskMm": 3.5,
+        "peakMm": 4.2,
+        "variabilityMm": 0.3,
+        "normalizedLoadIndex": 0.32,
+        "scale": "0-1 (lower is calmer)",
+        "expertRange": {
+          "min": 0.25,
+          "max": 0.55
+        }
+      },
+      "hesitationScore": {
+        "value": 12,
+        "scale": "0-100 (lower is better)",
+        "expertRange": {
+          "min": 0,
+          "max": 25
+        },
+        "components": {
+          "microPausesCount": 9,
+          "longFixationsOver700Ms": 5,
+          "repeatedLooksBeforeAction": 3
+        },
+        "timelineSegments": [
+          { "segment": "access", "score": 15 },
+          { "segment": "exposure", "score": 10 },
+          { "segment": "critical_view", "score": 9 },
+          { "segment": "dissection", "score": 13 },
+          { "segment": "clip_and_cut", "score": 12 },
+          { "segment": "closure", "score": 11 }
+        ]
+      }
+    },
+
+    "situationalAwarenessOrb": {
+      "peripheralAwareness": {
+        "value": 0.82,
+        "scale": "0-1",
+        "thresholds": {
+          "low": 0.4,
+          "medium": 0.6,
+          "high": 0.75
+        },
+        "glancesToContextPerMinute": 5.4,
+        "contextRois": [
+          "assistant",
+          "instrument_tray",
+          "anesthesia_area"
+        ]
+      },
+      "monitorEngagement": {
+        "value": 0.78,
+        "scale": "0-1 (task appropriate)",
+        "procedureExpectedRange": {
+          "min": 0.7,
+          "max": 0.9
+        },
+        "breakdown": {
+          "timeOnPrimaryMonitorMs": 648000,
+          "timeOnAuxMonitorsMs": 72000,
+          "timeOffScreensMs": 2870000
+        }
+      }
+    },
+
+    "precisionAndStabilityStrip": {
+      "gazeEntropy": {
+        "value": 0.24,
+        "scale": "0-1 (lower is more structured)",
+        "expertRange": {
+          "min": 0.2,
+          "max": 0.4
+        }
+      },
+      "steadyFixationIndex": {
+        "value": 0.88,
+        "scale": "0-1 (higher is steadier)",
+        "expertRange": {
+          "min": 0.8,
+          "max": 0.95
+        },
+        "microJitterArcMinMean": 7.5,
+        "microJitterArcMinStdev": 1.4
+      }
+    }
+  }
+}

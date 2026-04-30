@@ -1,0 +1,189 @@
+{
+  "sessionId": "CASE-2025-12-09-TKA-001",
+  "surgeon": {
+    "id": "SURG-143",
+    "name": "Mr. William Jackson",
+    "experienceLevel": "expert"
+  },
+  "metadata": {
+    "procedureType": "TKA Subvastus Approach",
+    "durationSeconds": 3504,
+    "recordingStartedAt": "2025-12-09T09:00:00Z"
+  },
+  "panels": {
+    "attentionHub": {
+      "activeMovementRatio": {
+        "value": 0.86,
+        "scale": "0-1 (higher = more active time)",
+        "interpretation": "highly_engaged",
+        "thresholds": {
+          "low": 0.6,
+          "medium": 0.75,
+          "high": 0.85
+        },
+        "timelineSegments": [
+          { "segment": "Incision ", "value": 0.88 },
+          { "segment": "Subvastus Plane Development", "value": 0.9 },
+          { "segment": "Medial Parapatellar Arthrotomy", "value": 0.87 },
+          { "segment": "Joint Exposure and Retraction", "value": 0.84 },
+          { "segment": "Intra-Articular Preparation", "value": 0.83 }
+        ]
+      },
+      "purposefulMovementIndex": {
+        "value": 0.92,
+        "scale": "0-1",
+        "interpretation": "highly_purposeful",
+        "thresholds": {
+          "low": 0.65,
+          "medium": 0.8,
+          "high": 0.9
+        },
+        "components": {
+          "straightToTargetMovementsPct": 88.0,
+          "microCorrectionMovementsPct": 9.0,
+          "wastedMovementsPct": 3.0
+        }
+      },
+      "dwellTimePerInstrument": {
+        "totalActiveMs": 3020000,
+        "instruments": [
+          {
+            "instrumentId": "scalpel",
+            "label": "Scalpel",
+            "activeMs": 260000,
+            "percentOfActive": 8.6
+          },
+          {
+            "instrumentId": "retractor",
+            "label": "Retractor",
+            "activeMs": 840000,
+            "percentOfActive": 27.8
+          },
+          {
+            "instrumentId": "forceps",
+            "label": "Forceps",
+            "activeMs": 620000,
+            "percentOfActive": 20.5
+          },
+          {
+            "instrumentId": "other",
+            "label": "Other / ancillary",
+            "activeMs": 1300000,
+            "percentOfActive": 43.1
+          }
+        ]
+      }
+    },
+
+    "workflowEfficiencyPanel": {
+      "trajectoryComplexity": {
+        "normalized": 0.21,
+        "scale": "0-1 (lower is better)",
+        "expertRange": { "min": 0.18, "max": 0.35 },
+        "totalPathLengthMm": 134200,
+        "meanStraightnessIndex": 0.87,
+        "notes": "High straightness and low complexity reflect efficient, planned hand paths."
+      },
+      "instrumentTransitionMatrix": {
+        "instruments": [
+          "scalpel",
+          "retractor",
+          "forceps",
+          "other"
+        ],
+        "matrix": [
+          [0.00, 0.62, 0.24, 0.14],
+          [0.55, 0.00, 0.28, 0.17],
+          [0.38, 0.41, 0.00, 0.21],
+          [0.33, 0.44, 0.23, 0.00]
+        ],
+        "meanTransitionTimeMs": 430,
+        "expertRangeTransitionTimeMs": { "min": 400, "max": 900 },
+        "notes": "Rows = source instrument, columns = target. Strong scalpel→retractor and retractor→forceps sequences reflect stable workflow cycles."
+      }
+    },
+
+    "cognitiveLoadBar": {
+      "handTremorIndex": {
+        "value": 0.14,
+        "scale": "0-1 (lower = less tremor)",
+        "expertRange": { "min": 0.1, "max": 0.35 },
+        "rmsDisplacementMm": 0.42,
+        "highPrecisionPhaseRmsMm": 0.31,
+        "timelineSegments": [
+          { "segment": "Incision ", "value": 0.16 },
+          { "segment": "Subvastus Plane Development", "value": 0.13 },
+          { "segment": "Medial Parapatellar Arthrotomy", "value": 0.14 },
+          { "segment": "Joint Exposure and Retraction", "value": 0.15 },
+          { "segment": "Intra-Articular Preparation", "value": 0.15 }
+        ]
+      },
+      "hesitationScore": {
+        "value": 11,
+        "scale": "0-100 (lower = better)",
+        "expertRange": { "min": 0, "max": 25 },
+        "components": {
+          "startStopEvents": 14,
+          "hoverEventsOver800Ms": 7,
+          "backtrackingMovements": 5
+        },
+        "hoverBeforeCriticalActionsMsMean": 520,
+        "timelineSegments": [
+          { "segment": "Incision ", "score": 13 },
+          { "segment": "Subvastus Plane Development", "score": 10 },
+          { "segment": "Medial Parapatellar Arthrotomy", "score": 9 },
+          { "segment": "Joint Exposure and Retraction", "score": 12 },
+          { "segment": "Intra-Articular Preparation", "score": 11 }
+        ]
+      }
+    },
+
+    "situationalAwarenessOrb": {
+      "bimanualCoordination": {
+        "value": 0.89,
+        "scale": "0-1 (higher = better)",
+        "thresholds": { "low": 0.6, "medium": 0.75, "high": 0.85 },
+        "percentTimeBothHandsEngaged": 81.0,
+        "asymmetryIndex": 0.18,
+        "notes": "High coordination with balanced dominant-hand precision and stable assisting-hand positioning."
+      },
+      "assistantInteractionEfficiency": {
+        "value": 0.86,
+        "scale": "0-1",
+        "meanInstrumentPassTimeMs": 610,
+        "unplannedInstrumentRequests": 2,
+        "handOffEvents": 41,
+        "timelineSegments": [
+          { "segment": "Incision ", "value": 0.83 },
+          { "segment": "Subvastus Plane Development", "value": 0.89 },
+          { "segment": "Medial Parapatellar Arthrotomy", "value": 0.88 },
+          { "segment": "Joint Exposure and Retraction", "value": 0.87 },
+          { "segment": "Intra-Articular Preparation", "value": 0.85 }
+        ]
+      }
+    },
+
+    "precisionAndStabilityStrip": {
+      "positionalAccuracy": {
+        "value": 0.91,
+        "scale": "0-1",
+        "meanDeviationMm": 1.3,
+        "highRiskZoneDeviationMm": 0.8,
+        "expertRangeDeviationMm": { "min": 0.7, "max": 2.5 }
+      },
+      "motionSmoothnessIndex": {
+        "value": 0.9,
+        "scale": "0-1",
+        "jerkScore": 0.19,
+        "expertRangeJerkScore": { "min": 0.15, "max": 0.4 },
+        "timelineSegments": [
+          { "segment": "Incision ", "value": 0.88 },
+          { "segment": "Subvastus Plane Development", "value": 0.92 },
+          { "segment": "Medial Parapatellar Arthrotomy", "value": 0.91 },
+          { "segment": "Joint Exposure and Retraction", "value": 0.89 },
+          { "segment": "Intra-Articular Preparation", "value": 0.9 }
+        ]
+      }
+    }
+  }
+}

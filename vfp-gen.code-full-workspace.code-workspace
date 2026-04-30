@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../VFP/vfp-api-lambda"
+		},
+		{
+			"path": "../../VFP/vfp-transcription-worker"
+		},
+		{
+			"path": "../../VFP/vfp-analysis-worker"
+		}
+	],
+	"settings": {}
+}

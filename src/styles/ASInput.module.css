@@ -1,0 +1,186 @@
+/* ASInput Video Analysis Center Styles */
+
+.container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #E0F4FF 0%, #FFE0F0 35%, #E0FFE0 70%, #F0F0FF 100%);
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.title {
+    font-size: 2em;
+    font-weight: bold;
+    color: #333;
+}
+
+.headerButtons {
+    display: flex;
+    gap: 10px;
+}
+
+.infoBox {
+    padding: 20px;
+    margin-bottom: 30px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 8px;
+}
+
+.infoText {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.urlCode {
+    background-color: #f0f0f0;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-family: monospace;
+    color: #333;
+}
+
+.emptyState {
+    padding: 60px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+}
+
+.emptyIcon {
+    width: 60px;
+    height: 60px;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.videoGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.videoCard {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.videoCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.videoCardContent {
+    padding: 16px;
+}
+
+.videoTitle {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.videoTitleIcon {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+    color: #FF6B6B;
+}
+
+.videoInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13px;
+    color: #666;
+}
+
+.videoInfoRow {
+    display: flex;
+    justify-content: space-between;
+}
+
+.videoInfoLabel {
+    font-weight: 600;
+}
+
+.videoActions {
+    display: flex;
+    gap: 8px;
+    padding: 12px;
+    border-top: 1px solid #eee;
+}
+
+.analyzeButton {
+    flex: 1;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.analyzeButton:hover {
+    opacity: 0.9;
+}
+
+.deleteButton {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.deleteButton:hover {
+    opacity: 0.8;
+}
+
+.modalTitle {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.modalContent {
+    margin-top: 20px;
+}
+
+.modalVideoInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 500px;
+    width: 90%;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}

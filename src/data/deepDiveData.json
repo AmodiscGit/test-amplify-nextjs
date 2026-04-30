@@ -1,0 +1,226 @@
+{
+  "title": "Medial Sub-Vastus Approach to the Left Knee",
+  "summary": "This procedure references specific anatomical structures such as the VMO (Vastus Medialis Obliquus), fascia, patella, MPFL (Medial Patellofemoral Ligament), and ACL (Anterior Cruciate Ligament). Key steps include making incisions, blunt dissection to expose the VMO and capsule, excising the fat pad and synovium, and removing osteophytes, while also commenting on the advantages of the surgical approach and the patient's condition.",
+  "sections": [
+    {
+      "id": "landmarks",
+      "title": "Initial Landmarks and Alignment",
+      "icon": "mdi:crosshairs-gps",
+      "content": {
+        "description": "The planning begins by identifying three major anatomical landmarks on the lower leg for determining the mechanical axis and alignment of the limb.",
+        "landmarks": [
+          "The patella",
+          "The tubicle (likely referring to the tibial tubercle)",
+          "The crest"
+        ],
+        "measurements": {
+          "tibiofibular_joint": "approximately 2.5 degrees",
+          "fibula_tip": "normally estimated to be about 5 degrees varus"
+        },
+        "procedure": "These angular estimates are used to position the guidance tool, as the surgeon states, 'my alignment rod is going to be somewhere down there'. This ensures the operative guidance is established before the incision is made."
+      }
+    },
+    {
+      "id": "incision",
+      "title": "Skin Incision (Medial Subvastus Approach)",
+      "icon": "mdi:surgical-scalpel",
+      "content": {
+        "description": "The surgical approach begins with a carefully positioned skin incision that serves as the gateway for subsequent dissection phases.",
+        "incision_details": {
+          "type": "slightly medial skin incision",
+          "position": "about a centimeter more medial than the middle"
+        },
+        "subsequent_steps": [
+          {
+            "step": "Exposing the VMO",
+            "detail": "Immediately after the skin incision, the surgeon proceeds through the fascia to expose the VMO (Vastus Medialis Oblique) muscle. The fascia is carefully released to allow the muscle to 'jump away' from it."
+          },
+          {
+            "step": "Locating the Capsule",
+            "detail": "Dissection continues, moving under the VMO toward the bottom of the muscle, where the surgeon performs blunt dissection to locate the capsule, which lies deep to the VMO."
+          },
+          {
+            "step": "Medial Arthrotomy",
+            "detail": "The incision leads to a traditional medial arthrotomy (an incision into the joint capsule). This arthrotomy is located medial to the tibia and runs up to the area where the MPFL (Medial Patellofemoral Ligament) joins."
+          }
+        ],
+        "advantages": "The traditional approach facilitates 'really good early quads function', less pain, and provides a 'really good interoperative view' of the patella's sitting and tracking."
+      }
+    },
+    {
+      "id": "vmo_exposure",
+      "title": "VMO Exposure and Dissection",
+      "icon": "mdi:eye-outline",
+      "content": {
+        "description": "This phase involves meticulous separation of tissue layers to gain access to the joint capsule through careful management of the VMO muscle.",
+        "vmo_exposure": {
+          "fascia_management": [
+            "Incision through fascia after making the medial skin incision",
+            "Fascia release using scissors to release 'just a little of the fascia'",
+            "Visualization of the VMO as the 'nice red muscle'",
+            "Vessel management - 'buzz those vessels' that are present in the area"
+          ],
+          "muscle_separation": "When lifting this layer up, the surgeon notes that the muscle 'sort of jumps away' from the fascia, which aids in separating the layers."
+        },
+        "dissection_technique": {
+          "objective": "Bypass the VMO to locate the joint capsule beneath it by 'coming in under the VMO'",
+          "steps": [
+            "Finding the bottom border of the VMO muscle",
+            "Using blunt dissection to locate the bottom of the VMO",
+            "Inserting finger under the VMO, noting being 'on top of the capsule'",
+            "Taking the muscle and tendon off the capsule, moving up toward the patella"
+          ]
+        },
+        "analogy": "The process is like carefully peeling back the layers of dense, multi-layered wrapping paper to expose the gift box (joint capsule) underneath, ensuring the integrity of the most visible layer (VMO muscle) is preserved."
+      }
+    },
+    {
+      "id": "arthrotomy",
+      "title": "Medial Structures and Arthrotomy",
+      "icon": "mdi:medical-bag",
+      "content": {
+        "description": "This stage focuses on opening the joint capsule to gain interior access through careful management of medial structures.",
+        "preparation": {
+          "muscle_tendon_release": "Surgeon performs blunt dissection to locate the capsule underneath the VMO, then takes the VMO muscle and tendon off the capsule, moving up toward the patella",
+          "landmark_identification": [
+            "Border of the patella",
+            "Patella tendon",
+            "MPFL reference at patella's equator where it inserts"
+          ]
+        },
+        "arthrotomy_procedure": {
+          "location": "Traditional medial arthrotomy made medial to the tibia",
+          "extent": "Runs right up to the incision made where the MPFL joins",
+          "immediate_actions": [
+            "Take out a little bit of fat pad",
+            "Perform little medial release under the capsule where it attaches to the tibia"
+          ],
+          "purpose": "Release necessary to gain enough mobility to be able to 'sublex the tibia'"
+        },
+        "joint_exposure": {
+          "lateral_extension": "Capsule incised laterally, moving in oblique direction from inferior to superior",
+          "result": "Fully exposes the joint revealing pathological features, specifically 'quite big osteophytes'",
+          "further_excision": "Excise synovium from the front of the femur to help with referencing"
+        },
+        "analogy": "Like carefully unzipping a sleeve (the capsule) along its seam (medial incision) to access the interior contents (the joint), followed by ensuring the edges are mobilized sufficiently."
+      }
+    },
+    {
+      "id": "retraction",
+      "title": "Joint Exposure and Retraction",
+      "icon": "mdi:expand-all-outline",
+      "content": {
+        "description": "This phase involves specific incisions, strategic use of retractors, and initial excisions of soft tissues for optimal surgical field preparation.",
+        "joint_exposure": {
+          "lateral_capsular_incision": "After medial arthrotomy, surgeon incises capsule laterally in oblique direction from inferior to superior",
+          "pathology_visualization": "Exposure reveals 'quite big osteophytes', confirming X-ray findings. Surgeon notes anxiety about tissue mobility due to fixed flexion and osteophytes",
+          "overall_view": "Successful exposure provides a 'beautiful view of the whole knee'"
+        },
+        "retraction_strategy": {
+          "muscle_retraction": "Retractor (like Hommann's) placed under VMO muscle",
+          "patella_tendon_protection": "Retractor placed under patella tendon, between tendon and fat pad for safe excision",
+          "safety_benefit": "Retractor provides protection and makes it safe to excise fat pad without damaging patella tendon"
+        },
+        "excision_procedures": [
+          {
+            "structure": "Fat Pad",
+            "method": "Using retractor safety to take out fat pad (additional to earlier small amount)"
+          },
+          {
+            "structure": "Synovium",
+            "location": "Just on the front of the femur",
+            "purpose": "To help reference the front of the femur"
+          },
+          {
+            "structure": "Meniscus",
+            "details": "Remove anterior and lateral meniscus for lateral compartment access and reference"
+          },
+          {
+            "structure": "ACL",
+            "method": "Excise remaining ACL starting at tibial attachment, moving up toward femur"
+          }
+        ]
+      }
+    },
+    {
+      "id": "assessment",
+      "title": "Intra-Articular Assessment (Exposure)",
+      "icon": "mdi:magnify",
+      "content": {
+        "description": "This stage involves comprehensive assessment of the joint interior immediately after achieving full exposure through the medial arthrotomy and lateral capsular incision.",
+        "exposure_achievement": {
+          "method": "Capsule incised laterally, moving in oblique direction from inferior to superior",
+          "result": "Incision 'exposes the joint' fully",
+          "visualization": "Surgeon achieves a 'beautiful view of the whole knee'"
+        },
+        "initial_assessment": {
+          "pathology_observed": "Immediate noting of 'quite big osteophytes', confirming X-ray findings",
+          "challenges_identified": "Presence of osteophytes and 'quite big fixed flexion' make surgeon 'anxious about how mobile all these soft tissues will be'",
+          "retraction_placement": "Strategic retractor placement under patella tendon, between tendon and fat pad"
+        },
+        "preparation_excisions": [
+          {
+            "structure": "Synovium",
+            "location": "Front of the femur",
+            "purpose": "Explicitly to 'help me reference' the front of the femur"
+          },
+          {
+            "structure": "Fat Pad",
+            "safety": "Excised using retractor protection"
+          },
+          {
+            "structure": "Meniscus",
+            "scope": "Anterior and lateral meniscus removal",
+            "reasons": ["Reference", "Access to lateral compartment"]
+          },
+          {
+            "structure": "ACL",
+            "method": "Excise remaining ACL from tibial attachment toward femur"
+          }
+        ],
+        "cartilage_evaluation": {
+          "degenerative_area": "One area observed to be bone, 'no cartilage'",
+          "healthy_area": "Another area shows 'full thickness cartilage'",
+          "normal_thickness": "Full thickness cartilage estimated at about 2 millimeters for most people"
+        }
+      }
+    },
+    {
+      "id": "benefits",
+      "title": "Benefits",
+      "icon": "mdi:thumb-up",
+      "content": {
+        "description": "The medial subvastus approach offers several significant advantages for both patient outcomes and surgical visualization.",
+        "patient_benefits": [
+          {
+            "benefit": "Early Quads Function",
+            "detail": "The medial subvastus approach facilitates 'really good early quads function'"
+          },
+          {
+            "benefit": "Quicker Mobility",
+            "detail": "Patients are noted to be 'out of bed quicker'"
+          },
+          {
+            "benefit": "Pain Reduction",
+            "detail": "The approach is associated with 'less pain'"
+          }
+        ],
+        "surgical_advantages": [
+          {
+            "advantage": "Superior Visualization",
+            "detail": "Provides a 'really good interoperative view of where your patella is sitting and tracking'"
+          },
+          {
+            "advantage": "Excellent Joint Access",
+            "detail": "Surgeon notes the 'beautiful view achieved into the knee joint'"
+          },
+          {
+            "advantage": "Precise Tissue Management",
+            "detail": "Surgical steps allow muscle to 'sort of jump away' from fascia, facilitating clean tissue separation"
+          }
+        ],
+        "overall_philosophy": "The approach balances surgical access with tissue preservation, optimizing both immediate surgical conditions and post-operative recovery."
+      }
+    }
+  ]
+}

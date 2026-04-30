@@ -1,0 +1,9 @@
+Get the conditional visibility showing
+
+Catch error in - executingQuery No current user to redirect user to login
+queryExecutor.js:91 Full error NoSignedUser: No current user
+    at GraphQLAPIClass._headerBasedAuth
+
+
+
+Export info in Route

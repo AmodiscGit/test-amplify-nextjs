@@ -1,0 +1,60 @@
+Surgical Report: Subvastus Approach to the Knee
+
+1.0 Case Details
+
+* Patient Name: [Patient Name]
+* Date of Surgery: [Date of Surgery]
+* Surgeon: [Surgeon's Name]
+* Preoperative Diagnosis: Severe Osteoarthritis of the Knee with Fixed Flexion Deformity.
+* Postoperative Diagnosis: Same as Preoperative Diagnosis.
+* Procedure Performed: Subvastus Approach to the Knee.
+
+2.0 Surgical Rationale and Objectives
+
+The subvastus approach was strategically selected for this procedure to leverage its distinct advantages in preserving the integrity of the quadriceps mechanism. This muscle-sparing technique is anticipated to facilitate a more rapid and less painful postoperative recovery compared to traditional approaches. Furthermore, it provides an excellent intraoperative view of the patellofemoral joint, which is crucial for accurately assessing patellar tracking after the placement of prosthetic components.
+
+The primary benefits informing the selection of this approach included:
+
+* Enhanced early quadriceps function: By avoiding incision of the quadriceps tendon, this approach is associated with superior initial muscle strength and control.
+* Potential for reduced postoperative pain and quicker mobilization: Preserving the major muscle group is expected to decrease pain, allowing the patient to mobilize and begin rehabilitation sooner.
+* Superior intraoperative view for assessing patellar tracking: The intact Vastus Medialis Obliquus (VMO) allows for a more anatomical and reliable assessment of patellar kinematics.
+
+The following sections will detail the sequential execution of this approach, from the initial skin incision to the complete exposure of the joint for total knee arthroplasty.
+
+3.0 Chronological Description of Procedure
+
+The following is a detailed, step-by-step account of the surgical procedure, beginning with the initial skin incision and culminating in the complete exposure of the knee joint for subsequent steps of the arthroplasty.
+
+3.1 Initial Incision and Superficial Dissection
+
+A skin incision was made approximately one centimeter medial to the anatomic midline of the knee. The dissection was carried down through the subcutaneous tissue to the underlying fascia. The fascia overlying the Vastus Medialis Obliquus (VMO) muscle was then incised, exposing the distinct red muscle fibers beneath. Diathermy was used to achieve hemostasis by coagulating small perforating vessels. This modality also aided in defining the dissection plane, as the thermal effect caused the muscle fibers to retract, further delineating the fascial layers.
+
+3.2 Development of the Subvastus Plane
+
+The surgical plane was developed by carefully dissecting beneath the VMO muscle belly. Using blunt finger dissection, a plane was established between the superficial VMO and the deep joint capsule. This plane was developed superiorly, elevating the conjoined muscle and tendon unit off the capsule to the level of the patellar equator, in the region of the Medial Patellofemoral Ligament (MPFL) insertion. This maneuver effectively mobilized the VMO without violating its fibers.
+
+3.3 Medial Parapatellar Arthrotomy and Initial Joint Entry
+
+With the VMO elevated, a standard medial parapatellar arthrotomy was performed. The incision began medial to the tibial border and extended superiorly along the medial edge of the patella and patellar tendon, terminating at the previously developed plane near the MPFL insertion point. Upon entering the joint, a portion of the infrapatellar fat pad was excised to improve visualization. A minor medial release was then performed at the capsular attachment to the tibia to gain sufficient laxity for subsequent subluxation of the tibia.
+
+3.4 Joint Exposure and Retraction
+
+A Homan's retractor was carefully placed deep to the VMO muscle belly, retracting it anteromedially to protect the soft tissue envelope and enhance exposure of the underlying joint capsule. An oblique incision was then made through the capsule, proceeding from inferior to superior while angling toward the lateral side. This fully opened the joint, exposing the articular surfaces of the femur and tibia. A second retractor was placed under the patella tendon, between the tendon and the fat pad, to protect it during the subsequent excision of the remaining fat pad and synovium.
+
+3.5 Intra-Articular Debridement and Preparation
+
+To prepare the joint for prosthesis implantation, a thorough debridement was conducted. Synovium was excised from the anterior aspect of the distal femur to create a clear surface for subsequent referencing and instrumentation. The anterior portion of the lateral meniscus was removed to improve access and visualization of the lateral compartment. Finally, the remnant of the Anterior Cruciate Ligament (ACL) was excised, proceeding from its tibial attachment superiorly toward the femur.
+
+With the joint fully exposed and prepared, a thorough assessment of the articular pathology was conducted.
+
+4.0 Key Intraoperative Findings
+
+This section documents the direct visual assessment of the joint pathology, which confirmed the preoperative radiographic findings and informed the subsequent stages of the procedure. The advanced degenerative state of the joint was immediately apparent upon exposure.
+
+The key pathological findings are summarized below:
+
+1. Significant Osteophyte Formation: Large osteophytes were present throughout the joint, consistent with the advanced arthritis noted on preoperative imaging. These formations contributed to the joint's restricted range of motion.
+2. Articular Cartilage Status: The articular surfaces displayed a heterogeneous pattern of cartilage wear. There were extensive areas of complete, full-thickness cartilage loss with exposed subchondral bone ("bone, no cartilage"). In other areas, full-thickness cartilage remained, estimated to be approximately 2 millimeters thick.
+3. Soft Tissue Considerations: The patient's large, preoperative fixed flexion deformity presented a notable challenge. The associated soft tissue contractures were anticipated to complicate soft tissue balancing and limit the overall mobility and exposure achievable during the procedure.
+
+These findings confirmed end-stage degenerative joint disease, validating the indication for total knee arthroplasty.

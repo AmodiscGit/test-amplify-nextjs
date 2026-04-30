@@ -1,0 +1,35 @@
+html, body, #__next { height: 100%; }
+body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+
+@media (prefers-color-scheme: dark) {
+	/* Make the whole app frame dark so component-level dark styles sit on a black canvas */
+	html, body, #__next {
+		background: #222;
+		color: #ffffff;
+	}
+
+	
+
+	/* Ensure default links / text inherit light color unless overridden */
+	a { color: inherit; }
+}
+
+/* Ensure react-confirm-alert overlay sits above app content */
+.react-confirm-alert-overlay {
+	position: fixed !important;
+	left: 0 !important;
+	top: 0 !important;
+	width: 100% !important;
+	height: 100% !important;
+	display: flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	z-index: 99999 !important;
+	background-color: rgba(235, 235, 235, 0.8) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+	.react-confirm-alert-overlay {
+		background: rgba(0, 0, 0, 0.8) !important;
+	}
+}

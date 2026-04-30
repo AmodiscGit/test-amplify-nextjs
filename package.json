@@ -1,21 +1,64 @@
 {
-  "name": "test-amplify-nextjs",
+  "name": "vfp-gen",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "20.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "lint": "eslint"
   },
   "dependencies": {
+    "@aws-amplify/ui-react": "^6.13.1",
+    "@aws-sdk/client-dynamodb": "3.966.0",
+    "@aws-sdk/client-polly": "^3.983.0",
+    "@aws-sdk/client-s3": "3.966.0",
+    "@aws-sdk/client-secrets-manager": "3.958.0",
+    "@aws-sdk/client-ses": "3.966.0",
+    "@aws-sdk/client-sqs": "3.966.0",
+    "@aws-sdk/util-dynamodb": "3.966.0",
+    "@casl/ability": "6.7.3",
+    "@casl/react": "5.0.0",
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "@ffmpeg/ffmpeg": "^0.12.10",
+    "@iconify/react": "6.0.2",
+    "@mui/lab": "7.0.1-beta.20",
+    "@mui/material": "7.3.6",
+    "@mui/system": "7.3.6",
+    "@reduxjs/toolkit": "2.11.1",
+    "aws-amplify": "^6.15.8",
+    "chalk": "5.6.2",
+    "crypto-js": "4.2.0",
+    "dayjs": "1.11.19",
+    "eventemitter3": "5.0.1",
+    "framer-motion": "^12.31.1",
+    "google-auth-library": "10.6.2",
+    "i18next": "25.7.2",
+    "json-logic-js": "2.0.5",
+    "lodash": "4.17.21",
+    "mammoth": "1.11.0",
     "next": "14.2.5",
+    "numeral": "2.0.6",
+    "pdfjs-dist": "3.11.174",
     "react": "18.2.0",
-    "react-dom": "18.2.0"
+    "react-dom": "18.2.0",
+    "react-redux": "9.2.0",
+    "recharts": "3.5.1",
+    "redux-persist": "6.0.0",
+    "sweetalert2": "11.26.17"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.5",
+    "tailwindcss": "^4",
     "typescript": "^5"
   }
 }

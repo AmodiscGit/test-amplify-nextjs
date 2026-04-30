@@ -1,0 +1,33 @@
+version: 1
+applications:
+  - appRoot: vfp-gen
+    frontend:
+      phases:
+        preBuild:
+          commands:
+            - npm install
+        build:
+          commands:
+            - pwd && echo "Current directory" && ls -la
+            - npm run build
+            - echo "Build completed, checking .next directory..."
+            - ls -la .next | head -10
+            - echo "Creating manifest..."
+            - echo "{\"version\": 2, \"framework\": \"Next.js\", \"imageOptimizationFrom\": \"source\"}" > .next/deploy-manifest.json
+            - echo "Manifest creation complete. Verifying..."
+            - test -f .next/deploy-manifest.json && cat .next/deploy-manifest.json && echo "SUCCESS: Manifest exists" || echo "ERROR: Manifest not found"
+
+      artifacts:
+        baseDirectory: .next
+        files:
+          - '**/*'
+
+      cache:
+        paths:
+          - node_modules/**/*
+          - .next/cache/**/*
+    backend:
+      phases:
+        build:
+          commands:
+            - echo "Backend build phase"

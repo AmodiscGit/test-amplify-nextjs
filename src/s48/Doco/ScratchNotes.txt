@@ -1,0 +1,65 @@
+Trigger another workflow server side
+
+Offtake Contract has orgId
+
+DO CHECK ON EXISTING DOCS WHEN GENERATING LOADS!
+
+Look at invisible fields showing on devmode
+
+Refine the save before proceding on the workflow buttons - may need to call the gql
+This is because the wf interact on the back end looks up the object - it does not take it as a param
+
+Route... 
+
+TODAY 
+
+- Silo list REMOVE ON change
+- Make sure new modules save in correct place
+- DONE - add has weigh bridge and bale weight - pull through to load
+- MetaData creation
+- Commercial invoice template
+
+- SHOW INVISIBLE CONTROLS IN devMode
+- Add add button to the dev mode - activate it
+- add email and website input controls (with built in regex... (can we do validation tho?))
+- TFS data in route and trigger TFS
+
+ENGINE DETAILS TO KNUT
+
+- GET FILE UPLOAD WORKING AGAIN - useFiles .. is not actually uploading the file
+
+routetype
+DOMTRAILERS
+TRAILERS
+STANDARDCONTAINER
+GROUPCONTAINER
+
+
+Implment the rest. nodeId, parentId, silo... 
+RTU the lists form the RTU subscription
+
+Some CORE functinality
+Make sure there is an RTU on workflow steps...
+
+Get custom metadata buttons working in the window view
+
+For window manager state an hooks:
+
+useList
+useObjectManage
+useObject
+useStateManager
+useUser //user details
+useAbilities //abilites
+
+
+Alter hook usage for:
+workflow side panel
+schedule container
+useScheduleFunctions
+
+Get the template designer component working.. use  WindowFormXXXX for ref
+
+
+- DONE - GET ETA working
+- DONE - Silo list update ON insertion

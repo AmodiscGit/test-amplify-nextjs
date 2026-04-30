@@ -1,0 +1,15 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-amoadminv2-dev-1dac7-authRole",
+      "UnauthRoleArn": "arn:aws:iam::333612100454:role/amplify-amoadminv2-dev-1dac7-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::333612100454:role/amplify-amoadminv2-dev-1dac7-authRole",
+      "Region": "eu-west-3",
+      "DeploymentBucketName": "amplify-amoadminv2-dev-1dac7-deployment",
+      "UnauthRoleName": "amplify-amoadminv2-dev-1dac7-unauthRole",
+      "StackName": "amplify-amoadminv2-dev-1dac7",
+      "StackId": "arn:aws:cloudformation:eu-west-3:333612100454:stack/amplify-amoadminv2-dev-1dac7/83ba95a0-83e8-11f0-9ac1-063014aa9c99",
+      "AmplifyAppId": "d2byzh4vnil76e"
+    }
+  }
+}

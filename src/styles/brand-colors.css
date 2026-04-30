@@ -1,0 +1,72 @@
+/* VFP Brand Colors */
+:root {
+  /* Primary Brand Colors */
+  --vfp-primary: #2563eb;
+  --vfp-primary-dark: #1d4ed8;
+  --vfp-primary-light: #3b82f6;
+  
+  /* Secondary Brand Colors */
+  --vfp-secondary: #64748b;
+  --vfp-secondary-dark: #475569;
+  --vfp-secondary-light: #94a3b8;
+  
+  /* Accent Colors */
+  --vfp-accent-blue: #0ea5e9;
+  --vfp-accent-green: #10b981;
+  --vfp-accent-purple: #8b5cf6;
+  --vfp-accent-orange: #f59e0b;
+  
+  /* Status Colors */
+  --vfp-success: #10b981;
+  --vfp-warning: #f59e0b;
+  --vfp-error: #ef4444;
+  --vfp-info: #0ea5e9;
+  
+  /* Red Variants (for logout button) */
+  --vfp-red-primary: #FF8042;
+  --vfp-red-dark: #e56829;
+  --vfp-red-light: #f87171;
+  --vfp-red-bg: #fef2f2;
+  
+  /* Neutral Colors */
+  --vfp-white: #ffffff;
+  --vfp-black: #000000;
+  --vfp-gray-50: #f8fafc;
+  --vfp-gray-100: #f1f5f9;
+  --vfp-gray-200: #e2e8f0;
+  --vfp-gray-300: #cbd5e1;
+  --vfp-gray-400: #94a3b8;
+  --vfp-gray-500: #64748b;
+  --vfp-gray-600: #475569;
+  --vfp-gray-700: #334155;
+  --vfp-gray-800: #1e293b;
+  --vfp-gray-900: #0f172a;
+  
+  /* Background Colors */
+  --vfp-bg-primary: #ffffff;
+  --vfp-bg-secondary: #f8fafc;
+  --vfp-bg-tertiary: #f1f5f9;
+  --vfp-bg-card: #ffffff;
+  --vfp-bg-sidebar: #f8fafc;
+  
+  /* Text Colors */
+  --vfp-text-primary: #1e293b;
+  --vfp-text-secondary: #64748b;
+  --vfp-text-muted: #94a3b8;
+  --vfp-text-inverse: #ffffff;
+  
+  /* Border Colors */
+  --vfp-border-light: #e2e8f0;
+  --vfp-border-medium: #cbd5e1;
+  --vfp-border-dark: #94a3b8;
+  
+  /* Shadow Colors */
+  --vfp-shadow-light: rgba(0, 0, 0, 0.05);
+  --vfp-shadow-medium: rgba(0, 0, 0, 0.1);
+  --vfp-shadow-dark: rgba(0, 0, 0, 0.15);
+  
+  /* Interactive States */
+  --vfp-hover-overlay: rgba(0, 0, 0, 0.05);
+  --vfp-active-overlay: rgba(0, 0, 0, 0.1);
+  --vfp-focus-ring: rgba(37, 99, 235, 0.2);
+}

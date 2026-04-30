@@ -1,0 +1,124 @@
+{
+  "mcq": [
+    {
+      "id": 1,
+      "question": "During the early phase of dissection, the surgeon releases fascia over the VMO. What is the primary functional objective of this maneuver in the context of a subvastus approach?",
+      "options": {
+        "A": "To reduce strain on the MPFL during flexion",
+        "B": "To enhance the mobility of the muscle–capsule interface and permit blunt elevation of the VMO",
+        "C": "To prevent postoperative hematoma formation",
+        "D": "To expose the adductor tubercle for navigation referencing"
+      },
+      "correct_answer": "B",
+      "rationale": "Releasing the fascia allows the VMO to lift cleanly off the capsule, creating a safe sub-VMO plane essential for the subvastus approach."
+    },
+    {
+      "id": 2,
+      "question": "While creating the sub-VMO interval, the surgeon notes the ability to slide a finger beneath the muscle and over the capsule. Why is this tactile confirmation significant in subvastus arthroplasty exposure?",
+      "options": {
+        "A": "It confirms avoidance of the superior genicular vessels",
+        "B": "It verifies that the capsular fibers remain intact and will preserve extensor mechanism continuity",
+        "C": "It ensures the MPFL is fully detached before patellar eversion",
+        "D": "It confirms that the infrapatellar branch of the saphenous nerve has been protected"
+      },
+      "correct_answer": "B",
+      "rationale": "Maintaining capsular integrity preserves the extensor mechanism and supports atraumatic patellar tracking assessment."
+    },
+    {
+      "id": 3,
+      "question": "The medial capsular release performed distal to the joint line is intended to permit tibial subluxation. In a stiff knee with fixed flexion and heavy osteophytes, which intraoperative risk is most reduced by achieving adequate early distal release?",
+      "options": {
+        "A": "Femoral notch blowout during intramedullary alignment",
+        "B": "Patella tendon avulsion during exposure",
+        "C": "Posterior tibial polyethylene impingement",
+        "D": "Over-resection of distal femur due to limited extension gap visualization"
+      },
+      "correct_answer": "B",
+      "rationale": "A stiff knee with limited tibial mobility places significant tension on the patella tendon; adequate release mitigates this risk."
+    },
+    {
+      "id": 4,
+      "question": "The surgeon removes synovium from the anterior distal femur to help reference the front of the femur. In total knee arthroplasty, what exposure-related problem does this step most directly mitigate?",
+      "options": {
+        "A": "Oversizing the femoral component by misidentifying the anterior cortex",
+        "B": "Impaction of the cutting block due to retained suprapatellar bursa",
+        "C": "Medial overhang of the femoral component",
+        "D": "Flexion–extension gap asymmetry caused by retained osteophytes"
+      },
+      "correct_answer": "A",
+      "rationale": "Revealing the true anterior cortex prevents inadvertent oversizing or anterior notching when placing the femoral cutting block."
+    },
+    {
+      "id": 5,
+      "question": "In discussing advantages of the subvastus approach, the surgeon emphasizes early quadriceps function and reduced pain. Which mechanistic explanation best aligns with those intraoperative observations?",
+      "options": {
+        "A": "Reduced femoral canal pressurization",
+        "B": "Avoidance of VMO splitting and preservation of its neuromuscular envelope",
+        "C": "Broader capsulotomy improves synovial fluid dynamics",
+        "D": "Reduced need for tibial tubercle osteotomy"
+      },
+      "correct_answer": "B",
+      "rationale": "The subvastus approach preserves VMO fibers and innervation, supporting faster quadriceps recovery and decreased pain."
+    },
+    {
+      "id": 6,
+      "question": "The surgeon excises the anterior horn of the lateral meniscus and the ACL remnants to better visualize the lateral compartment. In the context of component positioning, which intraoperative parameter benefits most directly from this improved visualization?",
+      "options": {
+        "A": "Tibial slope accuracy",
+        "B": "Femoral component external rotation referencing",
+        "C": "Patellar resurfacing thickness",
+        "D": "Notchplasty depth estimation"
+      },
+      "correct_answer": "B",
+      "rationale": "Clear visualization of the lateral compartment improves assessment of posterior condylar anatomy, guiding external rotation decisions."
+    },
+    {
+      "id": 7,
+      "question": "When evaluating cartilage thickness, the surgeon notes approximately 2 mm of full-thickness cartilage on the femoral surface. Which technical judgment does this measurement primarily inform?",
+      "options": {
+        "A": "Determining tibial resection depth relative to native slope",
+        "B": "Selecting the femoral component size to avoid anterior overhang",
+        "C": "Estimating bone loss compensation when balancing extension and flexion gaps",
+        "D": "Deciding whether to retain or sacrifice the PCL"
+      },
+      "correct_answer": "C",
+      "rationale": "Cartilage thickness guides the surgeon in equalizing bone resection with expected implant thickness to maintain balanced gaps."
+    },
+    {
+      "id": 8,
+      "question": "The surgeon remarks on significant osteophytes and stiffness. During subvastus exposure, which osteophyte pattern most commonly disrupts patellar tracking and therefore must be addressed early?",
+      "options": {
+        "A": "Lateral tibial spine osteophytes",
+        "B": "Medial femoral condyle periosteal ridging",
+        "C": "Suprapatellar osteophytes restricting superior patellar glide",
+        "D": "Posterior femoral condyle osteophytes encroaching on the PCL recess"
+      },
+      "correct_answer": "C",
+      "rationale": "Suprapatellar osteophytes interfere with patellar mobility, a key concern when patellar eversion is limited in subvastus approaches."
+    },
+    {
+      "id": 9,
+      "question": "The transcript reinforces that subvastus exposure provides a clear assessment of patellar tracking intraoperatively. Which postoperative complication is most directly reduced by optimizing tracking under this exposure?",
+      "options": {
+        "A": "Hemarthrosis",
+        "B": "Patellar tilt–related anterior knee pain",
+        "C": "Polyethylene oxidation",
+        "D": "Peroneal nerve palsy"
+      },
+      "correct_answer": "B",
+      "rationale": "Maltracking contributes heavily to postoperative anterior knee pain; improved intraoperative assessment reduces this complication."
+    },
+    {
+      "id": 10,
+      "question": "Considering the surgeon’s stepwise dissection, what is the primary safety advantage of placing the retractor under the patella tendon only after the fat pad interval has been developed?",
+      "options": {
+        "A": "It prevents inadvertent division of the transverse genicular artery",
+        "B": "It avoids excessive valgus force on the tibia",
+        "C": "It creates a protective plane that shields the tendon from sharp dissection and thermal energy",
+        "D": "It maintains tension in the extensor mechanism to aid femoral sizing"
+      },
+      "correct_answer": "C",
+      "rationale": "Developing the fat pad interval first ensures the surgeon sees and protects the patella tendon before placing the retractor."
+    }
+  ]
+}

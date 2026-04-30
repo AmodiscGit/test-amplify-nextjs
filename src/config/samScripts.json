@@ -1,0 +1,13 @@
+{
+  "intro": "Hi, I'm Sam, your guide inside the Ammo-disc Virtual Fellowship Programme. I'll walk you through how to upload your media and generate your first training case. First input whom you are teaching. and also what TOPIC it is, that you are teaching, into THE first box.",
+  "afterIInputCaseType": "Great, now please upload your media file - you can drop it right onto the page or click to select. I can process audio, video, PDFs, and Word documents.",
+  "afterUploadFile": "Thanks for uploading your file. Please confirm that you have the necessary consents to use this media for training an AI model, and select the appropriate content level classification.",
+  "afterFileUploadComplete": "Your file has been uploaded successfully. If it's an audio or video file, it will now be transcribed. This may take a few minutes depending on the length of the media.Once the transcript is ready, you can proceed to generate your teaching case structure.",
+  "afterTranscript": "Great, your media has been processed. Next, you can ask the AI to build a teaching structure from this transcript.",
+  "afterPhase1": "You now have editable teaching subheadings. Review or tweak them, then continue to generate a full detailed analysis.",
+  "prePhase2": "The AI has successfully analyzed your content in depth to create a comprehensive teaching structure. Click 'Proceed to Case Creation' to edit the case details before finalizing it.",
+  "afterPhase2": "Your detailed teaching is now ready to create the case details. First enter them in the first box and then press Create Case.", 
+  "afterCaseCreation": "Excellent! Before submitting the case, you can add or delete any videos to the case. Once you're happy with everything, click Submit and Create Case to finalize it.", 
+  "afterCaseSubmission": "Your case has been submitted successfully. Please wait while we upload all the elements to your teaching module.",
+  "afterCaseCompleted": "Here is your selected teaching case.  Please try out the different sections and ask me any questions in the chatbox below. You can click on the various sections such as the Deep Dive and the original video steps, or test yourself with the quickfire cards or M.C.Qs"
+}
